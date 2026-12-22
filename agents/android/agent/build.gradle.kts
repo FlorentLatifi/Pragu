@@ -54,7 +54,7 @@ android {
 dependencies {
     testImplementation("junit:junit:4.13.2")
     // Android's own org.json is a stub in JVM unit tests; this is the real implementation.
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
 }
 
 /** Fails the build if the merged manifest asks for network access. The agent must reach the CLI only through adb. */
