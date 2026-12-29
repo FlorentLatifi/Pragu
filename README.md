@@ -4,7 +4,7 @@
 
 Pragu finds accessibility barriers in your mobile app, shows who they hurt, and tells you how to fix them in your own code. *Prag* is Albanian for threshold: the step a wheelchair can't climb.
 
-> **Status: pre-alpha (M0 approved, milestone M1 in progress).** Android only. The walking skeleton works end to end on an emulator. Nothing is published to npm yet.
+> **Status: pre-alpha (M0 approved, milestone M1 in progress).** Android only. The walking skeleton works end to end on an emulator. Version 0.1.0 of [`pragu`](https://www.npmjs.com/package/pragu), [`@pragu/core`](https://www.npmjs.com/package/@pragu/core) and [`@pragu/report`](https://www.npmjs.com/package/@pragu/report) is on npm.
 
 ## What works today
 
