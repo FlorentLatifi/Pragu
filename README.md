@@ -31,6 +31,17 @@ JSON:   reports/rn-shop/pragu-result.json
 - One offline HTML report with numbered markers on the screenshot. Every issue says who it affects, what they experience, and how to fix it in React Native, Jetpack Compose and Android Views.
 - A versioned JSON result for machines.
 
+## Quickstart from npm
+
+You need Node 22.18+, `adb` (Android platform-tools) and an emulator or a phone with USB debugging.
+
+```bash
+npx pragu doctor
+npx pragu scan --app com.example.shop
+```
+
+`pragu doctor` checks Node, adb, the device and the agent, and prints the fix for anything missing. Replace `com.example.shop` with the id of your app, which must be installed on the device. The scan writes `pragu-report/pragu-report.html` and `pragu-report/pragu-result.json`, and exits 1 when it finds errors.
+
 ## Run it from source
 
 You need Node 22.18+, pnpm 12, JDK 17, the Android SDK (`ANDROID_HOME`) and an emulator or a phone with USB debugging.
