@@ -70,7 +70,7 @@ Pragu doctor
 1 problem to fix before scanning.
 ```
 
-`pragu scan` needs a running emulator or phone, so it is not shown with output here; it writes `pragu-report/pragu-report.html` and `pragu-report/pragu-result.json`, and exits 1 when it finds errors.
+`pragu scan` needs a running emulator or phone, and your app (replace `com.example.shop` with its id) installed on it, so it is not shown with output here; it writes `pragu-report/pragu-report.html` and `pragu-report/pragu-result.json`, and exits 1 when it finds errors.
 
 ### On every pull request
 
